@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Parcours | CEDITECH</title>
+    
+    <link rel="stylesheet" href="style.css">
+     
+    <!-- Police Google Fonts : Poppins pour un look moderne -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                MonPortfolio<span>.sec</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#parcours">Parcours</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#contact" class="btn-cta">Me Contacter</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SECTION ACCUEIL (HERO) -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <span class="badge">Étudiant CEDITECH</span>
+            <h1>Analyste SOC en devenir</h1>
+            <p>Passionné par la cybersécurité et la défense numérique. En formation intensive pour protéger les infrastructures et détecter les menaces.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-hero btn-primary">Me contacter</a>
+                <a href="#parcours" class="btn-hero btn-outline">Voir mon profil</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION MON PARCOURS -->
+    <section id="parcours" class="section">
+        <div class="section-title">
+            <h2>Mon Parcours</h2>
+            <p>De l'apprentissage technique à la surveillance de sécurité</p>
+        </div>
+
+        <div class="about-container">
+            <div class="about-img">
+                <!-- Image illustrative Cyber -->
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1351&q=80" alt="Cybersécurité et écran de code">
+            </div>
+            <div class="about-text">
+                <h3>Formation Analyste SOC</h3>
+                <p>
+                    Intégré au sein de <strong>CEDITECH</strong>, je suis un cursus intensif orienté vers la cybersécurité opérationnelle. Mon objectif est de maîtriser les outils de surveillance et de réponse aux incidents.
+                </p>
+                <p>
+                    En parallèle de mes bases techniques en informatique, je me spécialise dans l'analyse de logs, la détection d'intrusions et la protection des données sensibles pour assurer la sécurité des entreprises.
+                </p>
+                
+                <!-- Liste à puces stylisée -->
+                <ul style="margin-top: 20px; list-style: none;">
+                    <li style="margin-bottom: 10px; display: flex; align-items: center;">
+                        <i class="fa-solid fa-check-circle" style="color: var(--accent-color); margin-right: 10px;"></i>
+                        Surveillance des Réseaux & SIEM
+                    </li>
+                    <li style="margin-bottom: 10px; display: flex; align-items: center;">
+                        <i class="fa-solid fa-check-circle" style="color: var(--accent-color); margin-right: 10px;"></i>
+                        Gestion des Incidents de Sécurité
+                    </li>
+                    <li style="margin-bottom: 10px; display: flex; align-items: center;">
+                        <i class="fa-solid fa-check-circle" style="color: var(--accent-color); margin-right: 10px;"></i>
+                        Analyse de Vulnérabilités
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION COMPETENCES (Nouvelle section séparée) -->
+    <section id="competences" class="section" style="background-color: white;">
+        <div class="section-title">
+            <h2>Mes Compétences</h2>
+            <p>Les outils que je maîtrise au quotidien</p>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fa-brands fa-html5"></i>
+                <h4>HTML5 & Sémantique</h4>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h4>CSS3 & Responsive</h4>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-aws"></i>
+                <h4>AWS Amplify</h4>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-react"></i>
+                <h4>React.js</h4>
+            </div>
+            <div class="skill-card">
+                <i class="fa-solid fa-database"></i>
+                <h4>SQL & Bases de données</h4>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-git-alt"></i>
+                <h4>Git & GitHub</h4>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-microsoft"></i>
+                <h4>Microsoft 365</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION CONTACT -->
+    <section id="contact" class="section contact-section">
+        <div class="section-title">
+            <h2>Restons en Contact</h2>
+            <p>Vous avez un projet ou une question ? Écrivez-moi.</p>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="info-card">
+                    <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="info-content">
+                        <h4>Localisation</h4>
+                        <p>Abidjan, Côte d'Ivoire</p>
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="info-content">
+                        <h4>Email Professionnel</h4>
+                        <p>contact@monportfolio.dev</p>
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                    <div class="info-content">
+                        <h4>Téléphone</h4>
+                        <p>+225 07 00 00 00 00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <form>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" placeholder="Ex: Jean Kouassi">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="Ex: jean@email.com">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Sujet</label>
+                        <input type="text" id="subject" placeholder="Sujet de votre message">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" placeholder="Comment puis-je vous aider ?"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        Envoyer le message <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <a href="#" class="footer-logo">MonPortfolio.sec</a>
+            <p>Site réalisé dans le cadre de la formation CEDITECH.</p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+            <p style="font-size: 0.8rem; opacity: 0.7;">&copy; 2024 Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
